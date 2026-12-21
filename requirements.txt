@@ -1,0 +1,9 @@
+scikit-learn==1.7.2
+xgboost==3.1.2
+shap==0.51.0
+numpy
+pandas
+scipy
+matplotlib
+statsmodels
+jupyterlab
